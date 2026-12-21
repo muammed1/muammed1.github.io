@@ -1,12 +1,12 @@
 siteUrl: https://muammed1.github.io
 siteName: Mohammad Zeno — Software Engineering Portfolio
-defaultTitle: Mohammad Zeno — Backend Developer & Software Engineer
+defaultTitle: Mohammad Zeno — Software Engineer | Enterprise Systems & Business Logic
 defaultDescription: >-
-  Backend developer and software engineer specializing in PHP, Laravel, enterprise business
-  systems, relational databases, reporting, and production software delivery.
+  Software engineer specializing in enterprise systems, business logic, PHP, Laravel, relational
+  databases, reporting, and production software delivery.
 language: en
-brandRole: Backend Developer
-footerTagline: Backend engineering for clear, maintainable business systems.
+brandRole: Software Engineer
+footerTagline: Software engineering for clear, maintainable business systems.
 backToTopLabel: Back to top
 navigation:
   about: About
@@ -46,8 +46,8 @@ projectDetail:
     private: Private implementation
     public: Public project
 personJobTitles:
-  - Backend Developer
   - Software Engineer
+  - Backend Engineer
 personKnowsAbout:
   - PHP
   - Laravel

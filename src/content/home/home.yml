@@ -1,10 +1,10 @@
 hero:
   roles:
-    - Backend Developer
     - Software Engineer
+    - Backend Engineer
   availabilityLabel: Open to Work
-  primaryProjectId: gymbo
-  primaryActionLabel: View Gymbo case study
+  primaryProjectId: sabeeka
+  primaryActionLabel: View Sabeeka case study
   resumeActionLabel: View resume
   contactActionLabel: Contact me
   actionsAriaLabel: Portfolio actions
@@ -27,14 +27,14 @@ about:
     Backend implementation is only useful when it reflects real operational rules, data
     relationships, and maintenance needs.
   aiLearningNote: >-
-    My professional experience is in software engineering and backend delivery. My work with AI is
-    a current learning track focused on fundamentals, LLMs, prompt engineering, and AI-assisted
-    development—not a claim of production AI experience.
+    My professional experience is in software engineering and enterprise delivery. I have practical
+    experience with supervised AI-assisted development and created Presidential Governance, an
+    experimental agent skill. Broader AI engineering remains an active learning area.
   facts:
     - label: Backend
       value: PHP, Laravel, SQL, business logic
     - label: Systems
-      value: Healthcare software, Gymbo, reporting
+      value: Healthcare systems, Sabeeka ERP, Gymbo
     - label: Engineering
       value: Requirements, databases, debugging, integration
     - label: Current learning
@@ -56,12 +56,12 @@ skills:
 
 featuredWork:
   eyebrow: Featured work
-  title: A private system, documented as an engineering case study.
+  title: Software engineering in practice.
   description: >-
-    Gymbo is presented through verified workflow and architecture facts, with clear limits where
-    source code, deployment evidence, or screenshots are unavailable.
-  projectId: gymbo
-  statusLabel: Production delivery documented
+    Explore ERP business rules, fitness-management workflows and an open-source governance
+    skill for supervised AI-assisted development. Evidence and delivery limits are stated in each case study.
+  projectId: sabeeka
+  statusLabel: In development · locally tested
 
 projectsPage:
   title: Projects — Mohammad Zeno
@@ -102,14 +102,13 @@ approach:
 
 education:
   eyebrow: Education
-  title: Computer Engineering, in progress.
+  title: Final-year Computer Engineering student.
   description: >-
-    Only the verified education status is shown—without invented dates, GPA, honors, or graduation
-    details.
+    Studying at the University of Aleppo, with graduation expected at the end of 2027.
 
 contact:
   eyebrow: Contact
-  title: Let’s talk about backend work that matters.
+  title: Let’s talk about software engineering that matters.
   description: >-
     I’m open to software engineering and backend opportunities. Email is the most direct way to
     start a conversation; LinkedIn and GitHub are available for professional context.

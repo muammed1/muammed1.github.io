@@ -1,10 +1,11 @@
 order: 10
 visible: true
 title: Backend engineering
-description: Technologies and practices supported by professional production work.
+description: Technologies and practices supported by professional work and documented independent projects.
 items:
   - PHP
-  - Laravel
+  - Laravel (project development)
+  - Internal PHP framework (professional experience)
   - Enterprise application development
   - Business logic implementation
   - Production debugging and maintenance

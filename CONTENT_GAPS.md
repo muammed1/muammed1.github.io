@@ -36,10 +36,9 @@ The current sources do not establish enough evidence for the following:
 
 - Mohammad's current public city/country; Aleppo is documented for the university, not as a
   current residence;
-- exact Gymbo role, ownership boundaries, team size, dates, or complete individual authorship;
-- code-level proof or commit history for attributed Gymbo implementation work;
-- complete project-specific framework, database, version, frontend, infrastructure, and
-  deployment details unless explicitly resolved in the project-specific source set;
+- precise Gymbo dates, individual feature ownership, and complete individual authorship;
+- individual commit attribution for Gymbo implementation work;
+- deployed Gymbo software versions, frontend details and infrastructure topology;
 - deployment method, installation work, support scope, and client-facing responsibilities;
 - production scale, traffic, concurrency, reliability, recovery behavior, security
   implementation, test coverage, or measured performance;
@@ -59,7 +58,7 @@ All source paths below begin with
 | Topic                | Conflict                                                                                           | Public treatment                                                                                     |
 | -------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
 | Attendance timing    | The conflict register records periodic/asynchronous polling versus real-time/immediate wording     | Say device synchronization or periodic polling; make no real-time guarantee                          |
-| Adoption             | The conflict register records three active clients versus 3+ facilities                            | Use “multiple real-world clients/facilities” only if needed; omit the exact count and unit           |
+| Adoption             | Resolved by owner confirmation in December 2026 (three clients and three facilities)               | Label the count as a dated owner report; no independent deployment verification                      |
 | Table classification | 16 of 23 tables are called operational in one source and system-specific in another                | Omit the 16-table classification pending a complete schema inventory                                 |
 | Screen count         | 30+ conflicts with approximately 28–30 and 22 main post-login screens                              | Omit the count pending a route/screen inventory and definition                                       |
 | RBAC scope           | Simple manager/accountant roles conflict with a broader granular role set                          | Describe only high-level role-based access; do not state a complete role or permission matrix        |
@@ -74,7 +73,7 @@ Authoritative conflict register:
 
 The portfolio must omit these claims unless new authoritative evidence resolves them:
 
-- exact client/facility or user counts;
+- unverified current client/facility or user counts beyond the dated owner report;
 - exact screen counts or the unresolved 16-table classification;
 - sub-second reporting or any unsupported performance metric;
 - real-time or immediate attendance synchronization;
@@ -96,11 +95,10 @@ The portfolio must omit these claims unless new authoritative evidence resolves 
 2. Supply approved, sanitized Gymbo screenshots with captions and publication permission.
 3. Confirm a current location and explicit permission to publish it, if a location should appear
    in the contact section.
-4. Confirm Gymbo title, dates, team size, and individual contribution boundaries with durable
-   evidence such as commit history or an owner-approved contribution record.
+4. Confirm Gymbo dates and individual contribution boundaries with durable evidence such as commit
+   history or an owner-approved contribution record.
 5. Supply a route/screen inventory and complete classified schema/view inventory.
-6. Confirm client count, facility count, active status, evidence date, and the relationship
-   between clients and facilities.
+6. Verify live deployment revisions and independently substantiate the dated owner-reported adoption.
 7. Supply scheduler/worker configuration and a measured device-to-application latency range.
 8. Supply role/permission seeds and the application enforcement points.
 9. Supply audit schema, triggers/listeners, event coverage, retention, and immutability evidence.
@@ -111,3 +109,23 @@ The portfolio must omit these claims unless new authoritative evidence resolves 
 
 Resolved items should be removed only after the source mapping and public content are updated and
 revalidated together.
+
+## December 2026 update
+
+The newer Gymbo evidence resolves the previously unknown project stack, two-person team, shared
+engineering contribution and owner-reported adoption (three clients and three facilities as of
+December 2026). It does not establish installed revisions, individual feature ownership, precise
+dates, deployed schema, availability, or performance. Historical schema counts are not current
+deployment measurements.
+
+Sabeeka has source-backed engineering and local verification records, but has no confirmed
+customer deployment, adoption, production metrics or approved screenshots. Its sales posting and
+customer receipt workflows remain planned. The project start date is not documented.
+
+Presidential Governance is an experimental public instruction package with repeatable structural
+checks; independent behavioral acceptance and live tracker evaluation remain open. No agent
+reliability or productivity metrics are claimed.
+
+The 4Automata framework attribution is corrected to an internal Laravel-inspired PHP framework.
+Laravel project experience is independent. Detailed employer implementation, metrics and
+customer data are not published.
