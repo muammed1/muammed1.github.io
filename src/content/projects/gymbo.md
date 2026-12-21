@@ -1,14 +1,17 @@
 ---
 title: Gymbo
 summary: A gym-management platform connecting operational, financial, reporting, and biometric-attendance workflows.
-role: Documented engineering contribution
+role: Software engineer and architecture contributor (two-person team)
 published: true
 featured: true
-order: 1
+order: 2
 status: deployed
 privacy: private
 technologies:
-  - Web application
+  - PHP and Laravel
+  - MySQL
+  - Blade and Bootstrap
+  - JavaScript
   - Relational database
   - Dahua biometric devices
   - PDF and Excel reporting
@@ -24,8 +27,8 @@ seo:
 ---
 
 > **Evidence policy:** This case study uses the most conservative wording supported by the
-> available project documentation. Source code, a verified schema, production runbooks, and
-> sanitized interface screenshots were not available for public inspection. The diagrams are
+> available project documentation, owner confirmations and a review of a private source revision.
+> Deployed revisions, production runbooks and sanitized screenshots are not available for public inspection. The diagrams are
 > original architecture and workflow illustrations—not product screenshots or a detailed ERD.
 
 ## Project overview
@@ -33,8 +36,8 @@ seo:
 Gymbo is documented as a centralized web application for recurring gym operations: subscribers
 and memberships, prices and payments, attendance, physical resources, and management reporting.
 
-The available evidence describes an application in use while leaving its exact implementation
-stack and production topology undocumented. The useful engineering story is therefore the way
+The owner confirmed the application stack and use at multiple facilities. The exact deployed
+revisions and production topology remain undocumented. The useful engineering story is therefore the way
 business state moves through the system, not an unsupported framework or infrastructure label.
 
 ### What is documented
@@ -48,7 +51,7 @@ business state moves through the system, not an unsupported framework or infrast
 
 ### What is not established
 
-Language, framework, database engine, hosting, API contracts, deployment topology, and test
+Hosting, API contracts, deployed runtime versions, deployment topology and measured test
 coverage are not claimed here.
 
 ## Business context
@@ -70,13 +73,9 @@ movements and historical price versions.
 
 ## Contribution boundary
 
-Public-safe records support engineering involvement with the system. They do not provide enough
-evidence to publish a more precise project title or assign individual features to one contributor.
-
-Within that boundary, the documented work concerns business-rule clarity, historical data
-correctness, relational reporting, and external-device integration. This page does not assign every
-design decision solely to one person, and it avoids unsupported claims of sole authorship, team
-leadership, or exclusive subsystem ownership.
+I worked in a two-person team, contributing to both development and architectural decisions. The
+work covered business rules, relational data and reporting, financial workflows and attendance.
+Individual ownership of every implementation is not claimed.
 
 ## Functional scope
 
@@ -110,8 +109,7 @@ Locker and trainer management are included in the documented operational scope.
 Dashboards, reports, database views, and optional PDF or Excel export make operational information
 available for management workflows.
 
-These capabilities are described as implemented in narrative sources; code-level verification is
-unavailable. Role-based permissions are documented only at a high level, without a publishable
+These capabilities are documented in project descriptions and selected private source checks. Role-based permissions are documented only at a high level, without a publishable
 permission matrix.
 
 ## System structure
@@ -125,17 +123,17 @@ describes responsibility separation; it does not establish an independently depl
 
 ![Gymbo system context: users access a web application that applies business rules and stores operational records in a relational database. Reporting views support dashboards and PDF or Excel exports. Dahua attendance devices connect through a dedicated integration service layer.](/assets/diagrams/gymbo-system-context.svg)
 
-_High-level system context reconstructed from documented boundaries. Technology choices and
-deployment topology are deliberately excluded._
+_High-level system context reconstructed from documented boundaries. Deployment topology is deliberately excluded._
 
 > **Architecture boundary:** The evidence does not support microservices, Clean Architecture,
 > Domain-Driven Design, or event-driven architecture labels.
 
 ## Data and reporting design
 
-Project sources report a relational model with 23 tables and 15 database views. Those counts
-provide scale context only: table names, columns, keys, constraints, indexes, and view definitions
-are not available, so this page intentionally avoids a speculative ERD.
+Older project records describe 23 tables and 15 reporting views. A December 2026 source review
+of the SaaS development line counted 39 distinct table definitions and 15 view names. These
+are revision-specific migration counts, not measurements of deployed client databases. The
+portfolio avoids publishing private schema details.
 
 ### Operational records
 
@@ -175,8 +173,9 @@ Version activation, locking, and manual overrides are undocumented.
 
 ### Persist attendance idempotently
 
-First-or-create behavior means polling the same device event again should not create another
-attendance record. The exact deduplication identity key is undocumented.
+The inspected development revision uses first-or-create behavior keyed to the mapped subscriber
+and attendance time, so repeated observations can resolve to the same attendance record.
+Concurrent ingestion behavior and installed scheduling remain unverified.
 
 ### Reject conflicting assignments
 
@@ -194,7 +193,7 @@ and repeated observations must resolve to stable internal records.
 
 ![Six-step attendance workflow: reach a Dahua device, poll raw logs, map the device user to an internal subscriber, persist the attendance record idempotently, evaluate subscription eligibility, and make the record available to reporting.](/assets/diagrams/gymbo-attendance-flow.svg)
 
-_Attendance synchronization and reporting flow. Polling is documented; real-time delivery and
+_Attendance synchronization and reporting flow. A log-pull command is documented; real-time delivery and
 physical gate control are not._
 
 > **Integration boundary:** Device models, protocol or SDK, authentication, polling schedule,
@@ -207,7 +206,7 @@ The sources reveal practical tensions even where implementation details remain p
 
 | Engineering tension | Documented response | Known boundary |
 | --- | --- | --- |
-| The same device log may be observed again | First-or-create, idempotent persistence | Deduplication key and timestamp policy unavailable |
+| The same device log may be observed again | First-or-create, idempotent persistence | Subscriber and timestamp key inspected; concurrency and live scheduling unverified |
 | A device identity differs from a business identity | Map the device user to an internal subscriber | Provisioning and mismatch recovery unavailable |
 | Prices change while history must remain stable | Associate subscriptions with a price version | Activation and override rules unavailable |
 | Operational storage and report reading have different needs | Use database views for reporting projections | View definitions and refresh behavior unavailable |
@@ -220,8 +219,8 @@ infrastructure maturity are not inferred.
 
 - **Supported — connected operational workflows.** The sources describe subscriber, membership,
   financial, attendance, resource, dashboard, and reporting capabilities in one system.
-- **Partially documented — production status.** Materials describe deployed use, but no
-  independently verifiable adoption metric or client inventory is presented here.
+- **Owner-confirmed adoption.** In December 2026, three active clients and three active facilities
+  were reported. Installed revisions and independent production verification remain undocumented.
 - **Undocumented — operational topology.** Hosting, environments, tenancy, release, rollback,
   backup, and recovery procedures are not available.
 - **Not claimed — quality metrics.** No public performance, availability, traffic, security, or
@@ -248,8 +247,8 @@ No synthetic dashboard is presented as product evidence. If sanitized screenshot
 available, they can be added later with a clear caption and provenance. Until then, the diagrams
 remain deliberately abstract and non-deceptive.
 
-Deeper technical publication would require a verified schema or migrations, API contracts, device
-documentation, operating runbooks, and a publishable contribution record.
+Deeper technical publication would require permission to share sanitized schema, API contracts,
+device documentation and operating runbooks.
 
 ## Related engineering skills
 

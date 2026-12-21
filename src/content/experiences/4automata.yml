@@ -5,14 +5,15 @@ title: Software Engineer
 startDate: 2023-11
 endDate: 2026-07
 summary: >-
-  Developed, maintained, and enhanced enterprise software modules across multiple healthcare
-  management systems.
+  Full-time software engineering for integrated enterprise healthcare systems using PHP, an
+  internal Laravel-inspired framework, and Oracle Database.
 highlights:
-  - Implemented business features and maintained production systems.
-  - Debugged and resolved software defects across production modules.
-  - Analyzed business requirements and translated operational problems into technical solutions.
-  - Designed and improved business workflows.
-  - Worked directly with clients to understand and support their operational needs.
+  - Progressed from production defect resolution to development of complete modules and customer-requested sections.
+  - Researched asset depreciation and implemented user-defined variables and formulas that could be applied to assets.
+  - Developed laboratory interfaces, print templates and operational actions.
+  - Created Oracle views and complex multi-table SQL queries for business applications.
+  - Reused shared warehouse and accounting services across modules and implemented services when required.
+  - Worked directly with customers to clarify operational problems and translate requirements into software.
 domains:
   - Radiology
   - Laboratory Management

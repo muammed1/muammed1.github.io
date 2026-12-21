@@ -23,14 +23,14 @@ conflict files still control wording.
 
 ## Profile and homepage
 
-| Public topic                                                                    | Source path(s) in `muammed1/career-knowledge-base`                 |
-| ------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| Name, professional positioning, summary, public contact, location, availability | `01_PROFILE/01_MASTER_PROFILE.md`                                  |
-| Professional and learning-stage skills                                          | `01_PROFILE/SKILLS.md`; `01_PROFILE/LEARNING.md`                   |
-| Employment chronology, title, dates, and domains                                | `01_PROFILE/CAREER_TIMELINE.md`; `01_PROFILE/01_MASTER_PROFILE.md` |
-| Supported professional outcomes                                                 | `01_PROFILE/ACHIEVEMENTS.md`                                       |
-| Education and current status                                                    | `01_PROFILE/EDUCATION.md`                                          |
-| Certifications, including absence or status limits                              | `01_PROFILE/CERTIFICATIONS.md`                                     |
+| Public topic                                                                    | Source path(s) in `muammed1/career-knowledge-base`              |
+| ------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| Name, professional positioning, summary, public contact, location, availability | `01_PROFILE/MASTER_PROFILE.md`                                  |
+| Professional and learning-stage skills                                          | `01_PROFILE/SKILLS.md`; `01_PROFILE/LEARNING.md`                |
+| Employment chronology, title, dates, and domains                                | `01_PROFILE/CAREER_TIMELINE.md`; `01_PROFILE/MASTER_PROFILE.md` |
+| Supported professional outcomes                                                 | `01_PROFILE/ACHIEVEMENTS.md`                                    |
+| Education and current status                                                    | `01_PROFILE/EDUCATION.md`                                       |
+| Certifications, including absence or status limits                              | `01_PROFILE/CERTIFICATIONS.md`                                  |
 
 ## Gymbo case study
 
@@ -68,3 +68,18 @@ All paths below begin with
 When a source changes, review the corresponding structured data or content entry, this mapping,
 and `CONTENT_GAPS.md` together. If a source remains ambiguous, omit the exact claim or use the
 most conservative wording; never silently combine conflicting versions.
+
+## December 2026 career update
+
+The project and employment records dated December 2026 supersede older narrative-only statements.
+Public copy uses bounded summaries, without links to private implementation.
+
+| Public topic                                               | Source path in the career knowledge base                                                                                                                                     |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 4Automata role, progression and framework attribution      | `01_PROFILE/EXPERIENCE/4AUTOMATA/00_EXPERIENCE_INDEX.md`, `01_ROLE_AND_SCOPE.md`, `SOURCE_MAP.md`                                                                            |
+| Configurable depreciation, laboratory and Oracle work      | `01_PROFILE/EXPERIENCE/4AUTOMATA/03_FIXED_ASSETS.md`, `04_LABORATORY.md`, `05_ORACLE_AND_SERVICES.md`                                                                        |
+| Gymbo stack, shared contribution and reported adoption     | `02_PROJECTS/GYMBO_KNOWLEDGE_BASE_RESTRUCTURED/03_TECH_STACK.md`, `10_CAREER/PROJECT_CONTRIBUTION_FACTS.md`, `11_GOVERNANCE/SOURCE_REVIEW.md`                                |
+| Sabeeka scope and architecture                             | `02_PROJECTS/SABEEKA/00_PROJECT_INDEX.md`, `01_SCOPE.md`, `02_ARCHITECTURE.md`                                                                                               |
+| Sabeeka business decisions and local verification          | `02_PROJECTS/SABEEKA/04_CALCULATION.md`, `05_POSTING.md`, `06_OPENING_INVENTORY.md`, `07_STOCK_READS.md`, `09_PARTY_ACCOUNTS.md`, `10_VERIFICATION.md`, `11_CONTRIBUTION.md` |
+| Presidential Governance design, validator and case studies | `02_PROJECTS/PRESIDENTIAL_GOVERNANCE/00_PROJECT_INDEX.md`, `02_WORKFLOW.md`, `04_VALIDATOR.md`, `07_SABEEKA_CASES.md`, `08_VALIDATION.md`, `09_CONTRIBUTION.md`              |
+| Academic status                                            | `01_PROFILE/EDUCATION.md` and owner-confirmed final-year status and expected graduation end of 2027                                                                          |

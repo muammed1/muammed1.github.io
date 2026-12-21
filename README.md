@@ -1,8 +1,8 @@
 # Mohammad Zeno — Engineering Portfolio
 
 A static, engineering-focused portfolio for Mohammad Zeno. It presents verified professional
-experience, skills, education, and a substantial Gymbo case study without publishing private
-source material or overstating incomplete evidence.
+experience, skills, education, and engineering case studies for Sabeeka, Gymbo and Presidential
+Governance without publishing private source material or overstating incomplete evidence.
 
 Canonical deployment target: `https://muammed1.github.io`
 
