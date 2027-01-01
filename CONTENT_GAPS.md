@@ -17,8 +17,7 @@ confidential information, another company's branding, or a company-specific foot
 
 ### Sanitized Gymbo screenshots
 
-No publication-approved production screenshots are available. Screenshot components must remain
-hidden. The technical SVGs are labeled illustrations and must never be presented as product UI.
+No publication-approved production screenshots are available. January 2027 owner-supplied synthetic local-demo screenshots are authorized for the project gallery, with explicit captions. Production imagery remains withheld. The technical SVGs are labeled illustrations and must never be presented as product UI.
 
 Required owner input:
 
@@ -92,7 +91,7 @@ The portfolio must omit these claims unless new authoritative evidence resolves 
 ## Exact input needed to improve the portfolio
 
 1. Supply the approved resume PDF at the exact path above.
-2. Supply approved, sanitized Gymbo screenshots with captions and publication permission.
+2. Local-demo screenshots and captions were supplied and approved on January 1, 2027. Production imagery remains unavailable.
 3. Confirm a current location and explicit permission to publish it, if a location should appear
    in the contact section.
 4. Confirm Gymbo dates and individual contribution boundaries with durable evidence such as commit
@@ -119,7 +118,7 @@ dates, deployed schema, availability, or performance. Historical schema counts a
 deployment measurements.
 
 Sabeeka has source-backed engineering and local verification records, but has no confirmed
-customer deployment, adoption, production metrics or approved screenshots. Its sales posting and
+customer deployment, adoption, production metrics or production screenshots. Its sales posting and
 customer receipt workflows remain planned. The project start date is not documented.
 
 Presidential Governance is an experimental public instruction package with repeatable structural

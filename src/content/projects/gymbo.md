@@ -21,15 +21,24 @@ capabilities:
   - Relational database architecture
   - Operational and financial reporting
   - Biometric attendance-device integration
+gallery:
+  - image: ./images/gymbo-attendance.png
+    alt: Gymbo attendance analysis with hourly charts and a distribution chart.
+    caption: Attendance analysis in an isolated local demo using synthetic data.
+  - image: ./images/gymbo-finance.png
+    alt: Gymbo financial dashboard with income and operating-expense summary.
+    caption: Financial dashboard in an isolated local demo using synthetic data.
 seo:
   title: Gymbo engineering case study
   description: A documentation-led case study of Gymbo's membership, financial, reporting, and Dahua biometric-attendance workflows.
 ---
 
+[Download the illustrated case study (PDF)](/assets/portfolio/gymbo-case-study.pdf)
+
 > **Evidence policy:** This case study uses the most conservative wording supported by the
 > available project documentation, owner confirmations and a review of a private source revision.
-> Deployed revisions, production runbooks and sanitized screenshots are not available for public inspection. The diagrams are
-> original architecture and workflow illustrations—not product screenshots or a detailed ERD.
+> Deployed revisions and production runbooks are not available for public inspection. The gallery contains isolated local-demo screenshots with synthetic data. The diagrams are
+> original architecture and workflow illustrations, not product screenshots or a detailed ERD.
 
 ## Project overview
 
@@ -235,17 +244,16 @@ evidence from illustration.
 
 - Conservative summaries of documented capabilities.
 - Original high-level architecture and workflow diagrams.
+- Local-demo interface screenshots captured with synthetic data; physical-device testing was excluded.
 - Explicit limits wherever implementation evidence is absent.
 
 ### What is withheld or unavailable
 
 - Private source code and proprietary implementation detail.
 - Production data, client-sensitive information, and credentials.
-- Unverified screenshots, detailed schema, and deployment topology.
+- Production screenshots, detailed schema, and deployment topology.
 
-No synthetic dashboard is presented as product evidence. If sanitized screenshots become
-available, they can be added later with a clear caption and provenance. Until then, the diagrams
-remain deliberately abstract and non-deceptive.
+The gallery demonstrates the local application with synthetic data; it is not evidence of deployed versions or production performance.
 
 Deeper technical publication would require permission to share sanitized schema, API contracts,
 device documentation and operating runbooks.
