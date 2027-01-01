@@ -19,10 +19,19 @@ capabilities:
   - Inventory and valuation
   - Financial traceability
   - Authorization and audit
+gallery:
+  - image: ./images/sabeeka-purchase.png
+    alt: Arabic Sabeeka purchase document with received and payable material weights.
+    caption: Posted purchase in an isolated local demo using synthetic data.
+  - image: ./images/sabeeka-stock.png
+    alt: Sabeeka inventory balances showing quantities and costs by material.
+    caption: Inventory balances in an isolated local demo using synthetic data.
 seo:
   title: Sabeeka ERP engineering case study
   description: A case study of business-rule design, purchasing, inventory valuation and financial traceability in a Laravel ERP under development.
 ---
+
+[Download the illustrated case study (PDF)](/assets/portfolio/sabeeka-case-study.pdf)
 
 ## The business problem
 
@@ -63,4 +72,4 @@ The inventory inquiry reuses existing movement and valuation sources instead of 
 
 Local verification covers purchase calculation, discount ordering, inventory-opening reconciliation, repeat posting, rollback and competing writes. The engineering record distinguishes isolated checks, historical SQLite and MySQL runs, and targeted rechecks; it does not combine overlapping test counts or claim complete production validation.
 
-Sabeeka is an example of translating business decisions into software behavior and then checking that behavior at the points where it affects stock and financial records. Client data, private source code, screenshots and production impact claims are not published here.
+Sabeeka is an example of translating business decisions into software behavior and then checking that behavior at the points where it affects stock and financial records. Private source code, client data and production impact claims are not published. The gallery shows an isolated local demo using synthetic data, not production deployment.

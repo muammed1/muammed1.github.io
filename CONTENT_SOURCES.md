@@ -83,3 +83,16 @@ Public copy uses bounded summaries, without links to private implementation.
 | Sabeeka business decisions and local verification          | `02_PROJECTS/SABEEKA/04_CALCULATION.md`, `05_POSTING.md`, `06_OPENING_INVENTORY.md`, `07_STOCK_READS.md`, `09_PARTY_ACCOUNTS.md`, `10_VERIFICATION.md`, `11_CONTRIBUTION.md` |
 | Presidential Governance design, validator and case studies | `02_PROJECTS/PRESIDENTIAL_GOVERNANCE/00_PROJECT_INDEX.md`, `02_WORKFLOW.md`, `04_VALIDATOR.md`, `07_SABEEKA_CASES.md`, `08_VALIDATION.md`, `09_CONTRIBUTION.md`              |
 | Academic status                                            | `01_PROFILE/EDUCATION.md` and owner-confirmed final-year status and expected graduation end of 2027                                                                          |
+
+## January 2027 demo evidence
+
+Owner-supplied captures dated January 1, 2027 show isolated local application instances with synthetic data. The author supplied publication permission for the work and its demo materials. These assets do not establish a deployed version, live client data, performance, hardware verification or production adoption. The attached PDFs are original public portfolio presentations based on the approved screenshots, existing public case studies and the accompanying demo context, not copies of private source documents.
+
+| Public asset                                       | Demo source                                                             |
+| -------------------------------------------------- | ----------------------------------------------------------------------- |
+| `src/content/projects/images/sabeeka-purchase.png` | Sabeeka demo `cover.png`                                                |
+| `src/content/projects/images/sabeeka-stock.png`    | Sabeeka demo `04-stock-balances.png`                                    |
+| `src/content/projects/images/gymbo-attendance.png` | Gymbo demo `04-attendance-analysis.png`                                 |
+| `src/content/projects/images/gymbo-finance.png`    | Gymbo demo `05-finance-dashboard.png`                                   |
+| `public/assets/portfolio/sabeeka-case-study.pdf`   | Original public case study using owner-authorized Sabeeka demo captures |
+| `public/assets/portfolio/gymbo-case-study.pdf`     | Original public case study using owner-authorized Gymbo demo captures   |
